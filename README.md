@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Divyanshu Shrivastav
+# 👋 Hi, I'm Divyanshu Shrivastv
 
 ### 💻 Software Developer | BCA @ Galgotias University
 
